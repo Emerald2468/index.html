@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - UI Designer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-blue-200 to-purple-200 text-gray-900">
+  <!-- Navbar -->
+  <nav class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-4 flex justify-between h-16 items-center">
+      <a href="index.html" class="text-xl font-bold">Mya Chue San — UI Designer</a>
+      <div class="space-x-4">
+        <a href="index.html" class="hover:text-blue-600">Home</a>
+        <a href="about.html" class="hover:text-blue-600">About</a>
+        <a href="projects.html" class="hover:text-blue-600">Projects</a>
+<a href="graphics gallery.html" class="hover:text-blue-600">Gallery</a>
+        <a href="experience.html" class="hover:text-blue-600">Experience</a>
+        <a href="contact.html" class="hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Projects -->
+  <section class="max-w-6xl mx-auto p-6">
+    <h1 class="text-3xl font-bold">Projects</h1>
+    <p class="mt-2 text-gray-600">Showcasing projects and case studies.</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+      <div class="p-4 border rounded bg-white">
+        <h3 class="font-semibold text-lg">Student Registration Pay System</h3>
+        <p class="text-sm text-gray-600 mt-2">Designed a registration and payment system flows for university students to improve usability.</p>
+      </div>
+<div class="p-4 border rounded bg-white">
+        <h4 class="font-semibold text-lg">SME-Development Bank Internet Banking</h4>
+        <p class="text-sm text-gray-600 mt-2">Redesigned internet banking flows for customers.</p>
+      </div>
+      <div class="p-4 border rounded bg-white">
+        <h3 class="font-semibold text-lg">Graphics Design</h3>
+        <p class="text-sm text-gray-600 mt-2">Learning and practicing graphics design while creating simple visuals and layouts.</p>
+      </div>
+    </div>
+  </section>
+
+<div class="grid md:grid-cols-2 gap-8">
+<!-- Slideshow 2 -->
+  <div>
+    <h1 class="text-3xl font-bold text-center mb-8">Student Registration Pay System UI Design</h1>
+    <div class="relative w-full h-80 overflow-hidden rounded-lg border-2 border-gray-300 shadow-lg">
+      <img src="images/Stu Registration Pay UI design 1.jpg" class="slide2 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/Stu Registration Pay UI design 2.jpg" class="slide2 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/stu1.png" class="slide2 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/Stu Registration Pay UI design 3.jpg" class="slide2 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/stu2.png" class="slide2 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/stu3.png" class="slide2 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/stu4.png" class="slide2 absolute inset-0 w-full h-full object-contain hidden">
+    </div>
+  </div>
+  <!-- Slideshow 1 -->
+  <div>
+    <h1 class="text-3xl font-bold text-center mb-8">Internet Banking UI Design</h1>
+    <div class="relative w-full h-80 overflow-hidden rounded-lg border-2 border-gray-300 shadow-lg">
+      <img src="images/UI design 1.png" class="slide1 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/UI design 2.png" class="slide1 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/UI design 3.jpg" class="slide1 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/UI design 4.png" class="slide1 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/UI design 5.png" class="slide1 absolute inset-0 w-full h-full object-contain hidden">
+      <img src="images/UI design 6.png" class="slide1 absolute inset-0 w-full h-full object-contain hidden">
+    </div>
+  </div>
+</div>
+
+<script>
+  const slides1 = document.querySelectorAll(".slide1");
+  const slides2 = document.querySelectorAll(".slide2");
+  let current = 0;
+
+  // Show first slide for both slideshows
+  slides1[current].classList.remove("hidden");
+  slides2[current].classList.remove("hidden");
+
+  // Synchronized slideshow
+  setInterval(() => {
+    // Hide current slides
+    slides1[current].classList.add("hidden");
+    slides2[current].classList.add("hidden");
+
+    // Move to next slide
+    current = (current + 1) % slides1.length; // assumes same number of slides
+
+    // Show next slides
+    slides1[current].classList.remove("hidden");
+    slides2[current].classList.remove("hidden");
+  }, 3000);
+</script>
+  <!-- Footer -->
+  <footer class="bg-white border-t mt-12">
+    <div class="max-w-6xl mx-auto p-6 text-center text-sm text-gray-600">
+      © My Portfolio 
+    </div>
+  </footer>
+</body>
+</html>
